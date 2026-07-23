@@ -222,3 +222,6 @@ __marimo__/
 captures/
 *.pt
 bus.jpg
+
+# Claude Code: contesto e log di sessione, solo locali
+.claude/
