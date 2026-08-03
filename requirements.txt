@@ -1,0 +1,10 @@
+# Dipendenze dirette di LiveVisionAI.
+# PyTorch arriva da solo come dipendenza di ultralytics: non va elencato qui.
+ultralytics>=8.4,<9.0
+opencv-python>=4.10
+numpy>=1.26
+
+# Serve solo a --track: è il risolutore che riassocia gli oggetti tra un
+# fotogramma e l'altro. ultralytics lo installerebbe al volo al primo uso,
+# ma metterlo qui evita la sorpresa a chi clona il repo.
+lap>=0.5.12

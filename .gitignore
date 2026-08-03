@@ -225,3 +225,6 @@ bus.jpg
 
 # Claude Code: contesto e log di sessione, solo locali
 .claude/
+
+# Log della modalità sentinella (output di esecuzione, non codice)
+sentinel_log.txt
